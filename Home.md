@@ -1,1 +1,1 @@
-Welcome to the mostoffice wiki!
+Welcome to the SmallOffice wiki!
