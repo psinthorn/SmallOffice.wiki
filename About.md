@@ -1,4 +1,4 @@
-**TechStack**
+**Main TechStack**
 1. NodeJs, Express 
 2. MongoDB
 3. Express Handlebars
@@ -10,3 +10,5 @@
 
 **Deployment process**
 1. Github -> Travis-CI -> Docker Hub -> AWS
+
+**Middleware
